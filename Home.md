@@ -37,20 +37,33 @@ Player swipes up to jump 2 spaces
 
 ## MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
-### Week 1 (7/7 - 7/11/2014)
+
+###Tasks
+* Get art / images for game - 1 day
+* Make high score screen (code connections, etc.) - 1 day
+* Implement side scroller physics - 2 days
+ * Jump
+ * Gravity
+* Implement level scrolling - 1 day
+* Make character animations - 2 days
+* Make rocks sink - 1 day
+* Implement touch control - 1
+* Make start screen + transition into gameplay - 1 day
+
+### Week 1 (7/7 - 7/11/2015)
 * [goals for the week]
 
-### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
+### Week 2 (7/14 - 7/18/2015) - _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
 
-### Week 3 (7/21 - 7/25/2014)
+### Week 3 (7/21 - 7/25/2015)
 * [goals for the week]
 
-### Week 4 (7/28 - 8/1/2014) - _finishing core gameplay_
+### Week 4 (7/28 - 8/1/2015) - _finishing core gameplay_
 * [goals for the week, should be finishing all core gameplay]
 
-### Week 5 (8/4 - 8/8/2014)
+### Week 5 (8/4 - 8/8/2015)
 * [goals for the week]
 
-### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
+### Week 6 (8/11 - 8/15/2015) - _finishing the polish_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
