@@ -1,24 +1,24 @@
 ## Game Design
 ### Objective
-[explain the goal of the game]
+[explain the goal of the game]  
 Jump as far as possible to obtain a high score
 
 ### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+[detail the game mechanics, do not include anything about theme/artwork]  
 Single player game where the player controls the character and attempts to jump from rock to rock.
 Core loop: play game -> get high score -> repeat
 
 ### Level Design
-[describe what a typical level or puzzle would look like]
+[describe what a typical level or puzzle would look like]  
 The level will be procedurally generated and constantly scrolling to the left.
 
 ## Technical
 ### Controls/Input
-[describe the control scheme used in the game]
+[describe the control scheme used in the game]  
 Player touches once to jump one space
 Player swipes up to jump 2 spaces
 ### Scenes
-[list the different scenes/screens used in the game]
+[list the different scenes/screens used in the game]  
 * Main Menu
  * Image of the character
  * Play button
